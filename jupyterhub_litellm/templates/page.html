@@ -1,0 +1,12 @@
+{% extends "templates/page.html" %}
+
+{% block nav_bar_left_items %}
+  {{ super() }}
+  {% for name, url, admin_scope in litellm_nav_items %}
+    {% if not admin_scope or admin_scope in parsed_scopes %}
+      <li class="nav-item">
+        <a class="nav-link" href="{{ base_url }}{{ url }}">{{ name }}</a>
+      </li>
+    {% endif %}
+  {% endfor %}
+{% endblock nav_bar_left_items %}

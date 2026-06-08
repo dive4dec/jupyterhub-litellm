@@ -1,0 +1,28 @@
+# LiteLLM key configuration — maps directly to LiteLLM key parameters.
+#
+# Defaults apply to all users unless overridden per-user.
+# Set to null/omit for no limit (except budget_duration which disables auto-reset).
+#
+# Parameters (see https://docs.litellm.ai/docs/proxy/virtual_keys):
+#   max_budget:       max spend in USD per budget_duration window (float, e.g. 50.0)
+#   budget_duration:  rolling window after which spend resets: "30s", "15m", "24h", "30d"
+#   tpm_limit:        tokens per minute limit (integer)
+#   rpm_limit:        requests per minute limit (integer)
+#   duration:         key lifetime after which key deactivates: "30d", "24h", etc.
+#
+defaults:
+  max_budget: 100
+  budget_duration: "24h"
+  tpm_limit: null
+  rpm_limit: null
+  duration: "30d"
+
+# Per-user overrides (only fields you want to change)
+per_user:
+  # ccha23:
+  #   max_budget: null             # no budget limit
+  #   budget_duration: null        # no auto-reset
+  #   tpm_limit: null
+  #   rpm_limit: null
+  #   duration: "30d"
+
