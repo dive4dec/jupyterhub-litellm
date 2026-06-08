@@ -7,6 +7,7 @@ name = "jupyterhub-litellm"
 version = "0.1.0"
 description = "JupyterHub LiteLLM API key management handler"
 readme = "README.md"
+license = {text = "MIT"}
 requires-python = ">=3.9"
 dependencies = [
     "aiohttp",
@@ -14,6 +15,11 @@ dependencies = [
     "jupyterhub",
     "tornado",
 ]
+
+[project.urls]
+Homepage = "https://github.com/dive4dec/jupyterhub-litellm"
+Repository = "https://github.com/dive4dec/jupyterhub-litellm"
+Issues = "https://github.com/dive4dec/jupyterhub-litellm/issues"
 
 [project.optional-dependencies]
 test = ["pytest", "pytest-asyncio", "aiohttp"]
