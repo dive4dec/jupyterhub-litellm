@@ -1,5 +1,15 @@
 {% extends "templates/page.html" %}
 
+{% block meta %}
+  {{ super() }}
+  <link rel="manifest" href="{{ base_url }}pwa/manifest.json">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="JupyterLab">
+  <meta name="theme-color" content="#f37726">
+  <link rel="apple-touch-icon" href="{{ base_url }}pwa/apple-touch-icon.png">
+{% endblock meta %}
+
 {% block nav_bar_left_items %}
   {{ super() }}
   {% for name, url, admin_scope in litellm_nav_items %}
