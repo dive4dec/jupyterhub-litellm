@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "jupyterhub-litellm"
-version = "0.1.0"
+version = "0.1.1"
 description = "JupyterHub LiteLLM API key management handler"
 readme = "README.md"
 license = {text = "MIT"}
@@ -31,4 +31,4 @@ litellm-key = "jupyterhub_litellm"
 include = ["jupyterhub_litellm*"]
 
 [tool.setuptools.package-data]
-jupyterhub_litellm = ["templates/*.html"]
+jupyterhub_litellm = ["templates/*.html", "*.yaml"]
