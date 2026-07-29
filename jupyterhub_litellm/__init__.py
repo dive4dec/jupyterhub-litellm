@@ -83,6 +83,8 @@ def get_user_limits(username):
         payload["tpm_limit"] = limits["tpm_limit"]
     if limits.get("rpm_limit") is not None and limits["rpm_limit"] != -1:
         payload["rpm_limit"] = limits["rpm_limit"]
+    if limits.get("max_parallel_requests") is not None and limits["max_parallel_requests"] != -1:
+        payload["max_parallel_requests"] = limits["max_parallel_requests"]
     payload["duration"] = limits.get("duration") or "30d"
     
     return payload
